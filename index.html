@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Train Studios · Raid the Realm: Dragon Siege</title>
+<meta name="description" content="Cole Train Studios makes Raid the Realm: Dragon Siege, a one-tap dragon flying game for Android. Join the early test on Google Play.">
+<meta property="og:title" content="Raid the Realm: Dragon Siege · Be a tester">
+<meta property="og:description" content="Ride a dragon, torch the castles, slay the bosses and hatch mythical creatures. Join the early test on Google Play.">
+<meta property="og:image" content="https://coletrainstudios.com/img/feature.jpg">
+<link rel="icon" href="img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4f2ee; --card:#ffffff; --ink:#151515; --muted:#5d5d5d; --line:#dedbd5;
+    --coal:#141414; --steel:#2e2e2e; --gold:#EAAA00; --gold-lit:#FFD24D; --navy:#002855;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+  a{color:var(--navy)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+  header.hero{background:#fff;border-bottom:1px solid var(--line);text-align:center;padding:36px 0 30px}
+  header.hero img{width:min(560px,92%);height:auto;display:block;margin:0 auto}
+
+  .game{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;padding:44px 0 8px}
+  .game img{width:120px;height:120px;border-radius:26px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .eyebrow{font:600 13px/1 Oswald,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  h1{font:400 clamp(30px,5vw,44px)/1.1 Rye,serif;margin:0 0 8px}
+  .lede{margin:0;color:var(--muted);font-size:19px;max-width:60ch}
+
+  .tester{background:var(--coal);color:#f2f2f2;border-radius:18px;padding:30px 28px;margin:34px 0;position:relative;overflow:hidden}
+  .tester::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 26px,var(--navy) 26px 52px)}
+  .tester h2{font:400 28px/1.15 Rye,serif;margin:4px 0 6px;color:#fff}
+  .tester p.sub{margin:0 0 22px;color:#c9c9c9}
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .steps li{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;background:var(--steel);border-radius:12px;padding:14px 16px}
+  .num{width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--coal);display:grid;place-items:center;font:700 20px Oswald,sans-serif}
+  .steps strong{display:block;color:#fff;font-weight:600}
+  .steps span.note{color:#bdbdbd;font-size:15px}
+  .btn{display:inline-block;white-space:nowrap;text-decoration:none;font:700 15px/1 Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:13px 18px;border-radius:10px;background:var(--gold);color:var(--coal);box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}
+  .btn:hover{background:var(--gold-lit)}
+  .btn.alt{background:#fff;color:var(--navy)}
+  .btn.alt:hover{background:#e9eef5}
+  .help{margin:18px 0 0;font-size:15px;color:#bdbdbd}
+  .help a{color:var(--gold-lit)}
+
+  h3{font:700 15px/1 Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:40px 0 14px}
+  .shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+  .shots img{height:220px;width:auto;border-radius:12px;scroll-snap-align:start;border:1px solid var(--line);flex:none}
+
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+  .features li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .features b{display:block;font:700 16px Oswald,sans-serif;letter-spacing:.04em;margin-bottom:2px}
+  .features span{color:var(--muted);font-size:15px}
+
+  footer{margin-top:56px;border-top:1px solid var(--line);background:#fff}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;padding:22px 20px;font-size:15px;color:var(--muted)}
+  footer nav{display:flex;gap:18px}
+
+  @media (max-width:640px){
+    .game{grid-template-columns:1fr;text-align:center;justify-items:center}
+    .steps li{grid-template-columns:40px 1fr}
+    .steps li .btn{grid-column:1 / -1;text-align:center}
+    .num{width:40px;height:40px}
+    .shots img{height:170px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="img/logo.png" alt="Cole Train Studios logo: a steam engine with a conductor pulling a cart of coal through the mountains" width="1200" height="941">
+</header>
+
+<main class="wrap">
+  <section class="game">
+    <img src="img/icon.png" alt="Raid the Realm: Dragon Siege app icon" width="120" height="120">
+    <div>
+      <h1>Raid the Realm: Dragon&nbsp;Siege</h1>
+      <p class="lede">Ride a dragon, torch the castles, slay the bosses and hatch mythical creatures. One tap to flap, hold to breathe fire.</p>
+    </div>
+  </section>
+
+  <section class="tester" id="test">
+    <h2>Become a tester</h2>
+    <p class="sub">Help us get the game ready for launch. It takes about two minutes, it's free, and you'll get the game before anyone else.</p>
+    <ol class="steps">
+      <li>
+        <div class="num">1</div>
+        <div><strong>Join the testers group</strong><span class="note">Use the same Google account that's on your Android phone.</span></div>
+        
+        <a class="btn" href="https://groups.google.com/g/raid-the-realm" target="_blank" rel="noopener">Join group</a>
+      </li>
+      <li>
+        <div class="num">2</div>
+        <div><strong>Accept the test invite</strong><span class="note">Open this link and tap “Become a tester”.</span></div>
+        <a class="btn" href="https://play.google.com/apps/testing/com.cole_train_studios.raid_the_realm" target="_blank" rel="noopener">Join the test</a>
+      </li>
+      <li>
+        <div class="num">3</div>
+        <div><strong>Install from Google Play</strong><span class="note">Download it like any other app, and please keep it installed for at least 14 days.</span></div>
+        <a class="btn alt" href="https://play.google.com/store/apps/details?id=com.cole_train_studios.raid_the_realm" target="_blank" rel="noopener">Get it on Play</a>
+      </li>
+    </ol>
+    <p class="help">If Google Play says the app isn't available, wait a few minutes after step 2 and try again, and check that you're signed in to Play with the account you used to join the group. Still stuck? Email <a href="mailto:RaidTheRealm@gmail.com">RaidTheRealm@gmail.com</a>.</p>
+  </section>
+
+  <h3>Screenshots</h3>
+  <div class="shots">
+    <img src="img/kingdom_zeppelin.jpg" alt="Battling an orc war zeppelin over the castle kingdom" loading="lazy" width="1064" height="600">
+    <img src="img/swamp_mind_lance.jpg" alt="A psychic dragon over the swamp" loading="lazy" width="1064" height="600">
+    <img src="img/desert_holy_pillars.jpg" alt="Pillars of holy light in the desert" loading="lazy" width="1064" height="600">
+    <img src="img/frozen_peppermint.jpg" alt="The candy cane dragon in the frozen north" loading="lazy" width="1064" height="600">
+    <img src="img/skyisle_judgment.jpg" alt="Flying among the sky islands" loading="lazy" width="1064" height="600">
+    <img src="img/hatchery.jpg" alt="Hatching dragon eggs in the hatchery" loading="lazy" width="1064" height="600">
+  </div>
+
+  <h3>What's inside</h3>
+  <ul class="features">
+    <li><b>20 creatures to ride</b><span>Each with its own breath, ground attack, special skill and ultimate.</span></li>
+    <li><b>8 realms, 13 bosses</b><span>From the castle kingdom to the frozen north and the starlit Void.</span></li>
+    <li><b>Hatch and raise whelps</b><span>Bosses drop eggs in six rarities. Raise a whelp to fly at your side.</span></li>
+    <li><b>Fair and friendly</b><span>No accounts, plays offline, and ads are always optional.</span></li>
+  </ul>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Cole Train Studios</span>
+    <nav>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:RaidTheRealm@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
