@@ -4,54 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OrbitRig: 3D Viewer & Rigger | Cole Train Studios</title>
-<meta name="claude:search" content="The OrbitRig page from Cole Train Studios: an Android app for viewing, rigging and animating GLB 3D models and preparing them for 3D printing. It has a dark purple hero with the orbit-cube icon, steps to join the Google Play test, and feature lists for viewing, rigging, animating, printing and exporting.">
-<meta name="description" content="View, rig and animate 3D models, then get them ready for 3D printing. All on your phone, all offline.">
+<meta name="claude:search" content="The OrbitRig page from Cole Train Studios: an Android app for viewing, rigging and animating GLB 3D models and preparing them for 3D printing. A purple banner, a download button for the APK with install steps, a swipeable row of app screenshots and feature panels.">
+<meta name="description" content="View, rig and animate 3D models, then get them ready for 3D printing. Download the Android app.">
+<meta name="theme-color" content="#050b16">
 <meta property="og:title" content="OrbitRig: 3D Viewer & Rigger | Cole Train Studios">
-<meta property="og:description" content="View, rig and animate 3D models, then get them ready for 3D printing. All on your phone, all offline.">
-<meta property="og:image" content="img/orbitrig_feature.png">
+<meta property="og:description" content="View, rig and animate 3D models, then get them ready for 3D printing. Download the Android app.">
+<meta property="og:image" content="img/orbitrig_banner.jpg">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html" aria-label="Cole Train Studios home"><img src="img/gem.svg" alt="" width="52" height="45"><span><b>COLE TRAIN</b><small>STUDIOS</small></span></a>
+<a class="brand" href="index.html" aria-label="Cole Train Studios home"><img src="img/gem.svg" alt="" width="42" height="36"><span><b>COLE TRAIN</b><small>STUDIOS</small></span></a>
 <nav aria-label="Main"><a href="index.html">Home</a><a href="raid-the-realm.html">Raid the Realm</a><a href="orbitrig.html" aria-current="page">OrbitRig</a><a href="abducted.html">Abducted</a></nav>
 </div></header>
 <main>
 <style>
-.orb{background:#1e1238;color:#f4efff;padding:8px 0 56px}
-.orb .wrap{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
-.orb img{width:150px;border-radius:34px}
-.orb h1{color:#fff}.orb p{font-size:20px;color:#d6cbf3;margin:0;max-width:32em}
-.orb .tag{color:#4ff3e8;font:600 18px Oswald,sans-serif;letter-spacing:1px;margin-bottom:8px}
-.grps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:20px}
-.grp{background:#fff;border-radius:14px;padding:20px}
-.grp ul{margin:0;padding-left:20px;color:var(--muted)}.grp li{margin:4px 0}
+.ob{background:#1e1238}.ob img{width:100%;max-width:1240px;margin:0 auto}
+.orb{background:linear-gradient(#1e1238,var(--bg));padding:34px 0 40px}
+.orb .tag{color:#4ff3e8;font:600 18px Oswald,sans-serif;letter-spacing:1px}
+.dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:18px}
+@media(max-width:760px){.dl{grid-template-columns:minmax(0,1fr)}}
+.dl .big{font-size:19px;padding:14px 26px}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:18px}
+.panel h3{color:#4ff3e8}.panel ul{margin:0;padding-left:20px}.panel li{margin:4px 0}
 </style>
-<div style="background:#1e1238"><img src="img/orbitrig_feature.png" alt="OrbitRig: View, Rig, Animate, Print. By Cole Train Studios." width="1024" height="500" style="width:100%;max-width:1240px;margin:0 auto"></div>
+<div class="ob"><img src="img/orbitrig_banner.jpg" alt="OrbitRig: View, Rig, Animate, Print, by Cole Train Studios, with five app screens" width="1600" height="840"></div>
 <section class="orb"><div class="wrap">
-<div><h1>OrbitRig</h1>
-<p>A 3D studio in your pocket. Open GLB models, give them a skeleton, animate them and prepare them for 3D printing. Everything runs on your phone, offline.</p></div>
+<div class="tag">View &middot; Rig &middot; Animate &middot; Print</div><h1>OrbitRig</h1>
+<p style="font-size:20px">A 3D studio in your pocket. Open GLB models, give them a skeleton, animate them and prepare them for 3D printing. Everything runs on your phone, offline.</p>
+<div class="row"><a class="btn big" href="OrbitRig-3.2.apk" download>Download OrbitRig 3.2 for Android</a><a class="btn ghost" href="#screens">See screenshots</a></div>
+<p class="note">APK file, 15 MB. Android only.</p>
 </div></section>
-<section><div class="wrap">
-<h2>Become a tester</h2>
+<section id="download" style="padding-top:20px"><div class="wrap">
+<h2>Download and install</h2>
 <ol class="steps">
-<li><b>Email us</b> the Google account you use on your Android phone, so we can add you to the tester list. <div class="row" style="margin-top:10px"><a class="btn" href="mailto:RaidTheRealm@gmail.com?subject=OrbitRig%20tester">Email RaidTheRealm@gmail.com</a></div></li>
-<li><b>Accept the test invite</b> and tap "Become a tester". <div class="row" style="margin-top:10px"><a class="btn" href="https://play.google.com/apps/testing/com.coletrainstudios.orbitrig">Open the test invite</a></div></li>
-<li><b>Install it from Google Play</b> and keep it for at least 14 days.</li>
+<li><b>Tap Download</b> on your Android phone. <div class="row" style="margin-top:10px"><a class="btn" href="OrbitRig-3.2.apk" download>Download OrbitRig 3.2</a></div></li>
+<li><b>Open the file</b> when the download finishes, from the notification or your Downloads folder.</li>
+<li><b>Allow the install.</b> Android asks before installing apps from outside Google Play. Tap <b>Settings</b>, turn on <b>Allow from this source</b>, then go back.</li>
+<li><b>Tap Install</b>, then <b>Open</b>. To update later, download the new version here and install it over the old one. Your files stay.</li>
 </ol>
-<p class="note">If Google Play says the app isn't available, wait a few minutes after we add you, then try step 2 again.</p>
+<p class="note">OrbitRig is also in testing on Google Play. To join, email <a href="mailto:RaidTheRealm@gmail.com?subject=OrbitRig%20tester">RaidTheRealm@gmail.com</a> with the Google account on your phone.</p>
 </div></section>
-<section style="padding-top:0"><div class="wrap">
+<section id="screens" style="padding-top:10px"><div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots" tabindex="0" aria-label="Screenshots, swipe sideways"><img src="img/orbitrig_shot1.jpg" alt="An astronaut model in the Neon city scene" width="540" height="1080" loading="lazy"><img src="img/orbitrig_shot2.jpg" alt="The animation library on the Animate tab" width="540" height="1080" loading="lazy"><img src="img/orbitrig_shot3.jpg" alt="The model in wireframe view" width="540" height="1080" loading="lazy"><img src="img/orbitrig_shot4.jpg" alt="The model with the chrome look in the Canyon scene" width="540" height="1080" loading="lazy"><img src="img/orbitrig_shot5.jpg" alt="Picking a 360 degree scene" width="540" height="1080" loading="lazy"><img src="img/orbitrig_shot6.jpg" alt="Getting the model ready to 3D print on a printer bed" width="540" height="1080" loading="lazy"><img src="img/orbitrig_shot7.jpg" alt="Export formats and texture sizes" width="540" height="1080" loading="lazy"><img src="img/orbitrig_shot8.jpg" alt="Theme and display settings" width="540" height="1080" loading="lazy"></div><p class="hint">Swipe sideways for more.</p>
+</div></section>
+<section style="padding-top:10px"><div class="wrap">
 <h2>What it does</h2>
-<div class="grps"><div class="grp"><h3>View</h3><ul><li>Open any GLB or glTF model and spin it on a glowing turntable</li><li>Studio, Soft, Sun, Outdoor and Neon lighting</li><li>Wireframe, grid, full screen and screenshots</li><li>Recent files and favorites</li></ul></div><div class="grp"><h3>Rig</h3><ul><li>Auto-rig humans with 12, 24 or 37 joints, fingers included</li><li>Creature rig for fish, snakes, worms and tails</li><li>Custom rig: tap the model to place joints</li><li>Paint skin weights to fix how the mesh bends</li></ul></div><div class="grp"><h3>Animate</h3><ul><li>40+ free animations: sword combos, zombie walks, climbing, jumps</li><li>Import animations from other GLB files</li><li>Pose on a timeline with undo, mirror and foot lock</li><li>Blend animations and record videos</li></ul></div><div class="grp"><h3>3D print</h3><ul><li>Bambu Lab, Prusa, Creality, Elegoo and more, or a custom bed</li><li>Check for holes, floating parts, thin walls and overhangs</li><li>Cut big models into parts, hollow for resin, add a base</li><li>Pictures to lithophanes and keychains; save STL or 3MF</li></ul></div><div class="grp"><h3>Export</h3><ul><li>GLB with your rig and animations for Godot, Blender and Unity</li><li>STL, OBJ, PLY and 3MF</li><li>Texture sizes from 512 to 8K</li></ul></div></div>
-<p class="note">No account, no ads, no tracking. Your files stay on your phone. Animation library: Universal Animation Library 2 by Quaternius (CC0).</p>
+<div class="panels"><div class="panel"><h3>View</h3><ul><li>Open any GLB or glTF model and spin it on a glowing turntable</li><li>360° scenes: Neon city, Alien world, Village, Canyon, Ruins, Meadow and Studio</li><li>Chrome, wireframe and textured looks</li><li>Screenshots, recent files and favorites</li></ul></div><div class="panel"><h3>Rig</h3><ul><li>Auto-rig humans with 12, 24 or 37 joints, fingers included</li><li>Creature rig for fish, snakes, worms and tails</li><li>Custom rig: tap the model to place joints</li><li>Paint skin weights to fix how the mesh bends</li></ul></div><div class="panel"><h3>Animate</h3><ul><li>40+ free animations: sword combos, zombie walks, climbing, jumps</li><li>Import animations from other GLB files</li><li>Pose on a timeline with undo, mirror and foot lock</li><li>Blend animations and record videos</li></ul></div><div class="panel"><h3>3D print</h3><ul><li>Bambu Lab, Prusa, Creality, Elegoo and more, or a custom bed</li><li>Check for holes, floating parts, thin walls and overhangs</li><li>Cut big models into parts, hollow for resin, add a base</li><li>Pictures to lithophanes and keychains</li></ul></div><div class="panel"><h3>Export</h3><ul><li>GLB, STL, OBJ, PLY, 3MF, FBX and USDZ</li><li>Keeps your rig and animations for Godot, Blender and Unity</li><li>Texture sizes from 512 to 8K</li></ul></div><div class="panel"><h3>Your way</h3><ul><li>Orbit, Dark, AMOLED and Light themes</li><li>No account, no ads, no tracking</li><li>Works offline. Your files stay on your phone</li></ul></div></div>
+<p class="note">Animation library: Universal Animation Library 2 by Quaternius (CC0). <a href="orbitrig-privacy.html">Privacy policy</a>.</p>
 </div></section>
 </main>
 <footer><div class="wrap">
-<div>&copy; 2026 Cole Train Studios &middot; <a href="mailto:RaidTheRealm@gmail.com">RaidTheRealm@gmail.com</a></div>
+<div class="f1"><img src="img/gem.svg" alt="" width="30" height="26">COLE TRAIN STUDIOS</div>
 <nav aria-label="Footer"><a href="privacy.html">Raid the Realm privacy</a><a href="orbitrig-privacy.html">OrbitRig privacy</a><a href="https://www.youtube.com/@raidtherealm">YouTube</a><a href="https://www.facebook.com/share/1Ebd7ewAJp/">Facebook</a></nav>
+<div>&copy; 2026 Cole Train Studios &middot; <a href="mailto:RaidTheRealm@gmail.com">RaidTheRealm@gmail.com</a></div>
 </div></footer>
 </body>
 </html>
